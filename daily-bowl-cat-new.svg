@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 520" role="img" aria-label="PetBytes Daily Bowl CAT FOOD">
+ <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9160e9"/><stop offset="1" stop-color="#542ca5"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-opacity=".2"/></filter></defs>
+ <ellipse cx="190" cy="492" rx="115" ry="12" fill="#0b2a4a" opacity=".12"/>
+ <g filter="url(#s)"><path d="M55 42 Q190 24 325 42 L340 85 L330 474 Q190 496 50 474 L40 85Z" fill="url(#g)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+ <path d="M58 62 Q190 78 322 62" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="5"/>
+ <g transform="translate(190 112)"><circle r="26" fill="#fff"/><circle cx="-12" cy="-12" r="6" fill="#38b6ff"/><circle cy="-18" r="6" fill="#38b6ff"/><circle cx="12" cy="-12" r="6" fill="#38b6ff"/><path d="M-16 2 Q-16 -7 -8 -7 Q0 -7 0 2 Q0 -7 8 -7 Q16 -7 16 2 Q16 14 0 19 Q-16 14 -16 2" fill="#38b6ff"/></g>
+ <text x="190" y="157" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="900" fill="#fff" stroke="#542ca5" stroke-width="1">PetBytes</text>
+ <text x="190" y="218" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="900" fill="#fff" stroke="#542ca5" stroke-width="1">Daily Bowl</text>
+ <rect x="87" y="235" width="206" height="35" rx="17" fill="#fff"/><text x="190" y="259" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="900" fill="#542ca5">CAT FOOD</text>
+ <path d="M137 340 L130 258 L174 283 Q190 270 206 283 L250 258 L243 340 Q230 373 190 373 Q150 373 137 340Z" fill="#c4c8d5"/><path d="M142 281 L136 270 L163 291 M238 281 L244 270 L217 291" fill="#8e98ad"/><ellipse cx="166" cy="315" rx="7" ry="10" fill="#0b2a4a"/><ellipse cx="214" cy="315" rx="7" ry="10" fill="#0b2a4a"/><path d="M182 333 Q190 341 198 333" fill="none" stroke="#0b2a4a" stroke-width="5" stroke-linecap="round"/>
+ <path d="M90 386 Q190 360 290 386 L275 420 Q190 437 105 420Z" fill="#fff" opacity=".95"/>
+ <text x="190" y="409" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="800" fill="#542ca5">MADE FOR EVERYDAY FEEDING</text>
+ <rect x="67" y="438" width="105" height="34" rx="17" fill="#542ca5"/><text x="119" y="461" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="900" fill="#fff">500g</text>
+ <rect x="181" y="438" width="132" height="34" rx="17" fill="#ffd83d"/><text x="247" y="461" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="900" fill="#0b2a4a">LKR 1,600</text>
+ </g></svg>
