@@ -10,6 +10,5 @@
  <circle cx="153" cy="310" r="35" fill="#f3c68d"/><path d="M124 292 L125 260 L151 279 L177 260 L182 292" fill="#f3c68d"/><circle cx="143" cy="307" r="4" fill="#0b2a4a"/><circle cx="163" cy="307" r="4" fill="#0b2a4a"/><circle cx="225" cy="310" r="35" fill="#a8a4e9"/><path d="M196 292 L197 260 L223 279 L249 260 L254 292" fill="#a8a4e9"/><circle cx="215" cy="307" r="4" fill="#0b2a4a"/><circle cx="235" cy="307" r="4" fill="#0b2a4a"/>
  <path d="M90 386 Q190 360 290 386 L275 420 Q190 437 105 420Z" fill="#fff" opacity=".95"/>
  <text x="190" y="409" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="800" fill="#b92d78">A LITTLE TREAT OF LOVE</text>
- <rect x="67" y="438" width="105" height="34" rx="17" fill="#b92d78"/><text x="119" y="461" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="900" fill="#fff">150g</text>
- <rect x="181" y="438" width="132" height="34" rx="17" fill="#ffd83d"/><text x="247" y="461" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="900" fill="#0b2a4a">LKR 350</text>
+ <rect x="130" y="438" width="120" height="34" rx="17" fill="#fff" opacity=".96"/><text x="190" y="461" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="900" fill="#0b2a4a">150g</text>
  </g></svg>
