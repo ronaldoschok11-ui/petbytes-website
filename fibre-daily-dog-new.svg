@@ -10,6 +10,5 @@
  <path d="M145 340 Q118 315 130 275 Q142 247 164 260 L178 283 L198 283 L212 260 Q238 247 250 275 Q262 315 235 340 Q224 368 190 370 Q156 368 145 340Z" fill="#f4c98f"/><ellipse cx="164" cy="294" rx="8" ry="11" fill="#0b2a4a"/><ellipse cx="216" cy="294" rx="8" ry="11" fill="#0b2a4a"/><ellipse cx="190" cy="321" rx="17" ry="12" fill="#fff"/><ellipse cx="190" cy="315" rx="7" ry="5" fill="#0b2a4a"/>
  <path d="M90 386 Q190 360 290 386 L275 420 Q190 437 105 420Z" fill="#fff" opacity=".95"/>
  <text x="190" y="409" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="800" fill="#0756a7">MADE FOR EVERYDAY FEEDING</text>
- <rect x="67" y="438" width="105" height="34" rx="17" fill="#0756a7"/><text x="119" y="461" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="900" fill="#fff">500g</text>
- <rect x="181" y="438" width="132" height="34" rx="17" fill="#ffd83d"/><text x="247" y="461" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="900" fill="#0b2a4a">LKR 1,600</text>
+ <rect x="130" y="438" width="120" height="34" rx="17" fill="#fff" opacity=".96"/><text x="190" y="461" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="900" fill="#0b2a4a">500g</text>
  </g></svg>
