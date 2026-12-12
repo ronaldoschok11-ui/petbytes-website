@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 620" role="img" aria-labelledby="title desc">
+<title id="title">PetBytes Wet Treats pouch</title>
+<desc id="desc">Pink PetBytes Wet Treats stand-up pouch with playful pet illustrations and a bowl of treats.</desc>
+<defs>
+ <linearGradient id="bag" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb5dc"/><stop offset="1" stop-color="#f45aa9"/></linearGradient>
+ <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".65"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-20%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#0b2a4a" flood-opacity=".16"/></filter>
+</defs>
+<ellipse cx="260" cy="574" rx="165" ry="18" fill="#0b2a4a" opacity=".10"/>
+<g filter="url(#shadow)">
+ <path d="M120 65 Q260 48 400 65 L420 105 L412 545 Q410 575 380 580 L140 580 Q110 575 108 545 L100 105Z" fill="url(#bag)" stroke="#fff" stroke-width="7"/>
+ <path d="M113 100 Q260 84 407 100 L404 126 Q260 112 116 126Z" fill="#ed4d9b"/>
+ <path d="M124 142 Q260 130 396 142 L390 510 Q260 526 130 510Z" fill="url(#shade)" opacity=".65"/>
+ <path d="M128 530 Q260 545 392 530 L389 554 Q260 570 131 554Z" fill="#e63f91" opacity=".8"/>
+</g>
+<g fill="#0b2a4a" text-anchor="middle" font-family="Arial, sans-serif">
+ <text x="260" y="188" font-size="31" font-weight="700">🐾 PetBytes</text>
+ <text x="260" y="268" font-size="53" font-weight="800">Wet Treats</text>
+ <text x="260" y="303" font-size="17" font-weight="700" letter-spacing="2">FOR DOGS &amp; CATS</text>
+</g>
+<rect x="160" y="326" width="200" height="34" rx="17" fill="#fff" opacity=".9"/>
+<text x="260" y="349" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#d93688">A LITTLE TREAT OF LOVE</text>
+<!-- friendly pet silhouettes -->
+<g>
+ <circle cx="190" cy="430" r="48" fill="#f6d3a9"/>
+ <path d="M153 401 Q132 355 171 378 L190 395 L210 376 Q249 360 228 411Z" fill="#d49a63"/>
+ <circle cx="176" cy="425" r="5" fill="#0b2a4a"/><circle cx="204" cy="425" r="5" fill="#0b2a4a"/>
+ <ellipse cx="190" cy="445" rx="13" ry="9" fill="#6b4938"/>
+ <path d="M178 459 Q190 472 202 459" fill="none" stroke="#6b4938" stroke-width="4" stroke-linecap="round"/>
+ <circle cx="320" cy="430" r="45" fill="#a9a1c8"/>
+ <path d="M283 405 L279 365 Q310 374 320 390 Q339 370 359 365 L354 409Z" fill="#8179a8"/>
+ <circle cx="306" cy="425" r="5" fill="#0b2a4a"/><circle cx="334" cy="425" r="5" fill="#0b2a4a"/>
+ <path d="M313 443 Q320 451 327 443" fill="none" stroke="#514a72" stroke-width="4" stroke-linecap="round"/>
+</g>
+<ellipse cx="260" cy="510" rx="72" ry="26" fill="#fff" stroke="#f4d8e8" stroke-width="5"/>
+<path d="M190 507 Q260 545 330 507 L317 535 Q260 560 203 535Z" fill="#f8f4f7" stroke="#e7d4e0" stroke-width="4"/>
+<g fill="#9b563d"><circle cx="226" cy="500" r="11"/><circle cx="250" cy="493" r="12"/><circle cx="274" cy="501" r="11"/><circle cx="296" cy="495" r="10"/><circle cx="244" cy="515" r="9"/><circle cx="278" cy="516" r="9"/></g>
+<text x="260" y="562" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#fff">150g</text>
+</svg>
