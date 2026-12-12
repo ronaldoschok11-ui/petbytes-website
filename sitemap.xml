@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://petbytes-website.ronaldoschok11.workers.dev/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-<url><loc>https://petbytes-website.ronaldoschok11.workers.dev/about.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://petbytes-website.ronaldoschok11.workers.dev/dogs.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://petbytes-website.ronaldoschok11.workers.dev/cats.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://petbytes-website.ronaldoschok11.workers.dev/treats.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://petbytes-website.ronaldoschok11.workers.dev/contact.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://petbytes-website.netlify.app/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+<url><loc>https://petbytes-website.netlify.app/about.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://petbytes-website.netlify.app/dogs.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://petbytes-website.netlify.app/cats.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://petbytes-website.netlify.app/treats.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://petbytes-website.netlify.app/contact.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
