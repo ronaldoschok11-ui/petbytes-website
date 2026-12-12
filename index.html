@@ -110,6 +110,11 @@ html{scroll-behavior:smooth;overflow-x:hidden}body{overflow-x:hidden;color:var(-
 @media(max-width:900px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:700px}.packshot{height:210px;flex-basis:210px}.category-grid{grid-template-columns:1fr}}
 @media(max-width:600px){.wrap{padding:46px 18px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.product-card{padding:10px;border-radius:17px}.packshot{height:155px;flex-basis:155px}.product-card h3{font-size:13px}.product-card p{font-size:11px}.product-card .price{font-size:16px}.category-card{padding:16px;min-height:190px}.category-image{height:145px;flex-basis:38%;width:38%}.benefits-strip{padding:14px;gap:10px}}
 @media(max-width:380px){.product-grid{grid-template-columns:1fr}.packshot{height:210px;flex-basis:210px}}
+/* PETBYTES PRODUCT IMAGE CLEANUP v2 */
+.packshot,.product img,.visual{overflow:hidden!important;isolation:isolate}
+.packshot img,.product img,.visual:not(.wet) img{transform:scale(1.12);transform-origin:center center;max-width:none!important}
+.packshot img,.product img,.visual:not(.wet) img{object-fit:contain!important}
+.wet-product .packshot img,.visual.wet img{transform:none!important;object-fit:contain!important;padding:0!important;width:100%!important;height:100%!important}
 </style></head>
 <body>
 
