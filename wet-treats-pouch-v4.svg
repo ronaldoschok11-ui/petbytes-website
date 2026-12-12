@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 620" role="img" aria-labelledby="title desc">
+<title id="title">PetBytes Wet Treats 150g pouch</title><desc id="desc">Pink stand-up pouch for PetBytes wet treats for dogs and cats.</desc>
+<defs>
+ <linearGradient id="pouch" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9bd2"/><stop offset=".55" stop-color="#f45eae"/><stop offset="1" stop-color="#d92f88"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".48"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#8e1457" stop-opacity=".12"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="15" stdDeviation="13" flood-color="#6f2c56" flood-opacity=".22"/></filter>
+</defs>
+<ellipse cx="260" cy="565" rx="145" ry="19" fill="#8d4c70" opacity=".13"/>
+<g filter="url(#shadow)">
+ <path d="M135 75 Q260 48 385 75 L408 124 L397 520 Q260 556 123 520 L112 124 Z" fill="url(#pouch)" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
+ <path d="M135 75 Q260 48 385 75 L398 118 Q260 142 122 118 Z" fill="#ffd5e9" opacity=".95"/>
+ <path d="M125 132 Q260 154 397 132 L389 505 Q260 537 131 505 Z" fill="url(#shine)"/>
+ <path d="M148 92 Q260 111 372 92" fill="none" stroke="#d94c96" stroke-width="5" stroke-linecap="round" opacity=".65"/>
+ <g transform="translate(260 185)">
+  <circle r="32" fill="#fff"/>
+  <circle cx="-15" cy="-16" r="8" fill="#38b6ff"/><circle cx="0" cy="-23" r="8" fill="#38b6ff"/><circle cx="15" cy="-16" r="8" fill="#38b6ff"/><path d="M-20 2 Q-20 -8 -10 -8 Q0 -8 0 2 Q0 -8 10 -8 Q20 -8 20 2 Q20 18 0 24 Q-20 18 -20 2" fill="#38b6ff"/>
+ </g>
+ <text x="260" y="245" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="800" fill="#0b2a4a">PetBytes</text>
+ <text x="260" y="315" text-anchor="middle" font-family="Arial,sans-serif" font-size="48" font-weight="900" fill="#fff">WET</text>
+ <text x="260" y="362" text-anchor="middle" font-family="Arial,sans-serif" font-size="43" font-weight="900" fill="#fff">TREATS</text>
+ <rect x="172" y="382" width="176" height="35" rx="17" fill="#fff"/>
+ <text x="260" y="405" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="800" fill="#9d2868">FOR DOGS &amp; CATS</text>
+ <g transform="translate(260 458)">
+  <ellipse cx="-47" cy="0" rx="28" ry="31" fill="#f5c47d"/><circle cx="-56" cy="-8" r="5" fill="#0b2a4a"/><circle cx="-38" cy="-8" r="5" fill="#0b2a4a"/><ellipse cx="-47" cy="5" rx="8" ry="6" fill="#fff"/><path d="M-47 9 q-7 8 -13 0" fill="none" stroke="#0b2a4a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M10 -24 Q35 -48 58 -24 L64 18 Q35 44 7 18 Z" fill="#a7a4ec"/><path d="M13 -23 L7 -45 L28 -31 M47 -31 L66 -45 L60 -19" fill="#a7a4ec"/><circle cx="27" cy="-7" r="4" fill="#0b2a4a"/><circle cx="48" cy="-7" r="4" fill="#0b2a4a"/><path d="M34 3 q4 6 8 0" fill="none" stroke="#0b2a4a" stroke-width="3" stroke-linecap="round"/>
+ </g>
+ <text x="260" y="520" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="900" fill="#fff">150g</text>
+</g>
+</svg>
