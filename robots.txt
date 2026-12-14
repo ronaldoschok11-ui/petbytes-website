@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://petbytes-website.netlify.app/sitemap.xml
+Sitemap: https://petbytes-website.onrender.com/sitemap.xml
