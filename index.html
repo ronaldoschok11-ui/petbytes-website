@@ -126,6 +126,62 @@ html{scroll-behavior:smooth;overflow-x:hidden}body{overflow-x:hidden;color:var(-
 /* PETBYTES APPROVED JPG PRODUCT IMAGES */
 .packshot,.visual,.product img{display:flex;align-items:center;justify-content:center;overflow:hidden;background:transparent!important}
 .packshot img,.visual img,.product img{display:block;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center center!important;padding:0!important;margin:0 auto!important;transform:none!important}
+</style><style>
+/* PETBYTES BRANDED HEADER — soft colour, clear logo focus */
+header.nav{
+  background:linear-gradient(105deg,#e8f7ff 0%,#f5fbff 48%,#ffedf6 100%)!important;
+  border-bottom:1px solid #dcecf7!important;
+  box-shadow:0 5px 20px rgba(11,42,74,.07)!important;
+  position:relative;
+  isolation:isolate;
+}
+header.nav:after{
+  content:"";
+  position:absolute;
+  left:0;right:0;bottom:0;height:3px;
+  background:linear-gradient(90deg,#38b6ff 0%,#8c8ce6 52%,#ff66c4 100%);
+  pointer-events:none;
+}
+header.nav .brand,
+header.nav>a:first-child,
+header.nav>a.logo{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:max-content;
+  max-width:100%;
+  padding:8px 15px!important;
+  border:1px solid rgba(255,255,255,.95)!important;
+  border-radius:18px!important;
+  background:rgba(255,255,255,.94)!important;
+  box-shadow:0 7px 20px rgba(11,42,74,.11),0 0 0 4px rgba(255,255,255,.28)!important;
+  position:relative;
+  z-index:1;
+}
+header.nav .brand img,
+header.nav>a:first-child img,
+header.nav>a.logo img{
+  display:block!important;
+  object-fit:contain!important;
+  filter:drop-shadow(0 2px 2px rgba(11,42,74,.08));
+}
+header.nav .links a,
+header.nav .navlinks a{
+  color:#0b2a4a!important;
+  font-weight:700!important;
+  border-radius:999px;
+  transition:background .18s ease,color .18s ease;
+}
+header.nav .links a:hover,
+header.nav .navlinks a:hover{
+  background:rgba(255,255,255,.78);
+  color:#d92d86!important;
+}
+@media(max-width:760px){
+  header.nav .brand,
+  header.nav>a:first-child,
+  header.nav>a.logo{border-radius:15px!important;padding:7px 12px!important}
+}
 </style></head>
 <body>
 
